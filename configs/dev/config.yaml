@@ -1,0 +1,17 @@
+group_definitions:
+  - name: data-engineering
+    users:
+      - alice.wong@databricks.com
+      - bob.smith@databricks.com
+      - charlie.nguyen@databricks.com
+
+  - name: platform-ops
+    users:
+      - diana.lee@databricks.com
+      - evan.martinez@databricks.com
+
+  - name: ml-team
+    users:
+      - fiona.chen@databricks.com
+      - george.kumar@databricks.com
+      - hannah.park@databricks.com
